@@ -1,4 +1,4 @@
- import React, { useState, useCallback, useRef, useMemo, useEffect } from 'react';
+import React, { useState, useCallback, useRef, useMemo, useEffect } from 'react';
 import Blockly from 'blockly';
 import * as BlocklyJS from 'blockly/javascript';
 import BlocklyEditor from './components/BlocklyEditor';
@@ -1503,6 +1503,7 @@ const App: React.FC = () => {
             <NavButton icon="fas fa-save" alt="Save Project" onClick={handleSaveProject} />
             <NavButton icon="fas fa-folder-open" alt="Load Project" onClick={handleLoadProject} />
             <NavButton icon="fas fa-sync-alt" alt="Reload App" onClick={() => setIsReloadConfirmOpen(true)} />
+            <NavButton icon="fas fa-info-circle" alt="About" onClick={() => setIsAboutOpen(true)} />
             <div className="w-px h-16 bg-slate-300/50 mx-2"></div>
             <NavButton 
               src={`data:image/svg+xml,${encodeURIComponent(`

@@ -58,6 +58,31 @@ const AboutModal: React.FC<AboutModalProps> = ({ onClose }) => {
         </div>
         
         <div className="flex-1 overflow-y-auto p-8 text-slate-700 leading-relaxed">
+          <section className="mb-10 bg-slate-50 p-6 rounded-xl border border-slate-200">
+            <h3 className="text-xl font-bold text-[#4B8CC2] mb-3 flex items-center gap-2">
+              <i className="fas fa-copyright"></i>
+              Developer &amp; License Notice
+            </h3>
+            <p className="font-semibold text-slate-800 mb-2">
+              &copy; 2026 Moshe Chimovich. All rights reserved.
+            </p>
+            <p className="mb-3">
+              This software (<strong>STACKKIDI</strong>) was developed by <strong>Moshe Chimovich</strong> and is provided strictly for <strong>educational and non-commercial use</strong>.
+            </p>
+            <p className="mb-4">
+              Unauthorized copying, redistribution, modification, or commercial use of this software, its source code, or its original assets&mdash;in whole or in part&mdash;is strictly prohibited without prior written permission from the author.
+            </p>
+            <p className="text-sm text-slate-600">
+              For inquiries, permissions, or support, please contact:{' '}
+              <a
+                href="mailto:scratchjredu@gmail.com"
+                className="font-bold text-[#4B8CC2] hover:underline"
+              >
+                scratchjredu@gmail.com
+              </a>
+            </p>
+          </section>
+
           <section className="mb-10 pb-8 border-b border-slate-100">
             <h3 className="text-xl font-bold text-[#4B8CC2] mb-4">Send Us Feedback</h3>
             {status === 'success' ? (

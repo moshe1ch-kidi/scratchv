@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+ import React, { useState, useRef } from 'react';
 import Blockly from 'blockly';
 import * as BlocklyJS from 'blockly/javascript';
 import * as En from 'blockly/msg/en';
@@ -1322,6 +1322,7 @@ const BlocklyEditor: React.FC<BlocklyEditorProps> = ({ onCodeChange, xml, onXmlC
         scrollbars: true,
         trashcan: true,
         sounds: false,
+        media: 'https://unpkg.com/blockly@10.4.3/media/',
         grid: {
             spacing: 20,
             length: 3,
